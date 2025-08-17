@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/goal-reminder.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/goal-reminder", "dest": "api/goal-reminder.js" }
+  ]
+}
